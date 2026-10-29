@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "dataandapis": {
+      "url": "https://dataandapis.com/mcp",
+      "headers": { "X-Api-Key": "${DATAANDAPIS_KEY}" }
+    }
+  }
+}

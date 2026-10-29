@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.dataandapis/catalog",
+  "title": "Data and APIs",
+  "description": "Search, read and call 125+ data APIs: sanctions, barcodes, IP intelligence, companies, holidays",
+  "version": "1.0.0",
+  "websiteUrl": "https://dataandapis.com/mcp/setup",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dataandapis.com/mcp",
+      "headers": [
+        {
+          "name": "X-Api-Key",
+          "description": "Your dataandapis.com API key (free account: 500 tokens a month). Optional for search_apis and get_api; required for call_api.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
