@@ -1,7 +1,7 @@
 # Data and APIs — MCP server
 
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server that puts the whole
-[dataandapis.com](https://dataandapis.com) catalog inside your AI assistant: 125+ REST APIs over
+[dataandapis.com](https://dataandapis.com) catalog inside your AI assistant: 128 REST APIs over
 public and official datasets, one API key for all of them.
 
 - **Server URL:** `https://dataandapis.com/mcp` (Streamable HTTP, protocol 2025-06-18, stateless)
