@@ -1,4 +1,6 @@
 # Data and APIs — MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-data-and-apis-dataandapis-mcp-400c5f10/badge.svg)](https://www.tensorblock.co/mcp/servers/github-data-and-apis-dataandapis-mcp-400c5f10)
+
 
 A remote [Model Context Protocol](https://modelcontextprotocol.io) server that puts the whole
 [dataandapis.com](https://dataandapis.com) catalog inside your AI assistant: 128 REST APIs over
